@@ -16,4 +16,5 @@ Biblioteka implementuje ogólnie znane wzorce EIP(więcej informacji [tutaj](htt
 * [MulticastProcessor](https://github.com/SAREhub/PHP_Client/blob/master/src/SAREhub/Client/Processor/MulticastProcessor.php) - pozwala na wysłanie tego samego komunikatu wejściowego do większej liczby podpiętych procesorów, żeby przetworzyć go na różne sposoby
 * [Splitter](https://github.com/SAREhub/PHP_Client/blob/master/src/SAREhub/Client/Processor/Splitter.php) - używany do podzielenia(za pomocą wybranej implementacji strategii) ciała komunikatu na części, które są potem przetwarzane po kolei przez podpięty processor 
 * [Router](https://github.com/SAREhub/PHP_Client/blob/master/src/SAREhub/Client/Processor/Router.php) - Pozwala na wybranie którą ścieżką(procesorem) przetworzyć komunikat wejściowy za pomocą funkcji routing(zwraca klucz ścieżki)
- 
+* [HeaderAppenderProcessor](https://github.com/SAREhub/PHP_Client/blob/master/src/SAREhub/Client/Processor/HeaderAppenderProcessor.php) - Dodaje statyczne nagłówki do komunikatu
+* [ExchangeCatcherProcessor](https://github.com/SAREhub/PHP_Client/blob/master/src/SAREhub/Client/Processor/ExchangeCatcherProcessor.php) - "łapie" wszystkie exchange i trzyma jako historię(przydatne przy testowaniu)
